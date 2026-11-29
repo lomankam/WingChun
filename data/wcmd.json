@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "platformVersion": "V26.0",
   "project": "Master Lo Wing Chun Knowledge Platform",
-  "generatedAt": "2026-11-21",
+  "generatedAt": "2026-11-29",
   "sourceNote": "Updated by WingChun Admin one-click publisher.",
   "categories": {
     "forms": {
@@ -1840,6 +1840,39 @@
         "titleEn": "confirmed",
         "category": "draft",
         "updatedAt": "2026-11-21"
+      }
+    },
+    {
+      "episode": 51,
+      "title": {
+        "zh": "詠春「拍手」的制敵思維｜拍開的是手，瓦解的是對方的攻擊部署",
+        "en": "Wing Chun Pak Sao: The Art of Subduing the Opponent | Deflect the Hand, Dismantle the Enemy’s Offensive Strategy"
+      },
+      "category": {
+        "id": "techniques",
+        "zh": "特定技巧",
+        "en": "Specific Techniques",
+        "status": "draft"
+      },
+      "tags": [],
+      "concepts": [],
+      "skills": [],
+      "difficulty": "to_be_confirmed",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "youtube": {
+        "videoId": "7h-HVExcTL8",
+        "url": "https://youtu.be/7h-HVExcTL8",
+        "thumbnail": "https://i.ytimg.com/vi/7h-HVExcTL8/hqdefault.jpg",
+        "publishedAt": "2026-11-29T12:43:32Z"
+      },
+      "dataStatus": {
+        "youtubeBasic": "confirmed_from_youtube_api",
+        "titleEn": "confirmed",
+        "category": "draft",
+        "updatedAt": "2026-11-29"
       }
     }
   ]
