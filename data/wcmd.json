@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "platformVersion": "V26.0",
   "project": "Master Lo Wing Chun Knowledge Platform",
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-06",
   "sourceNote": "Updated by WingChun Admin one-click publisher.",
   "categories": {
     "forms": {
@@ -1873,6 +1873,39 @@
         "titleEn": "confirmed",
         "category": "draft",
         "updatedAt": "2026-11-29"
+      }
+    },
+    {
+      "episode": 52,
+      "title": {
+        "zh": "詠春「拍手」的攻防轉化｜從單一動作到連續應變，掌握瞬間的變化",
+        "en": "Wing Chun Pak Sau: The Transition Between Attack and Defense | From a Single Movement to Continuous Adaptation, Mastering Split-Second Changes"
+      },
+      "category": {
+        "id": "techniques",
+        "zh": "特定技巧",
+        "en": "Specific Techniques",
+        "status": "draft"
+      },
+      "tags": [],
+      "concepts": [],
+      "skills": [],
+      "difficulty": "to_be_confirmed",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "youtube": {
+        "videoId": "GHQmUz2iZXI",
+        "url": "https://youtu.be/GHQmUz2iZXI",
+        "thumbnail": "https://i.ytimg.com/vi/GHQmUz2iZXI/hqdefault.jpg",
+        "publishedAt": "2026-12-05T19:05:57Z"
+      },
+      "dataStatus": {
+        "youtubeBasic": "confirmed_from_youtube_api",
+        "titleEn": "confirmed",
+        "category": "draft",
+        "updatedAt": "2026-12-06"
       }
     }
   ]
