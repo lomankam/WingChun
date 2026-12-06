@@ -33,7 +33,7 @@
 binding = "AI"
 ```
 
-部署 Worker 前，請確認 Cloudflare 帳戶已啟用 Workers AI。Worker 會使用 `env.AI`，預設模型為 `@cf/qwen/qwen3-30b-a3b-fp8`；如需調整，可設定非機密變數 `AI_MODEL`。
+部署 Worker 前，請確認 Cloudflare 帳戶已啟用 Workers AI。Worker 會使用 `env.AI`，預設模型為 `@cf/qwen/qwen3.8-27b`；如需調整，可設定非機密變數 `AI_MODEL`。
 
 - 阿智：`POST /api/ai/chat`
 - 管理員發布未填英文標題時：Worker 自動產生英文標題
