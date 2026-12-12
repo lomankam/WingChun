@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "platformVersion": "V26.0",
   "project": "Master Lo Wing Chun Knowledge Platform",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-12",
   "sourceNote": "Updated by WingChun Admin one-click publisher.",
   "categories": {
     "forms": {
@@ -1906,6 +1906,39 @@
         "titleEn": "confirmed",
         "category": "draft",
         "updatedAt": "2026-12-06"
+      }
+    },
+    {
+      "episode": 53,
+      "title": {
+        "zh": "詠春拳的應敵智慧｜動作可以千變萬化，守護自身安全才是根本",
+        "en": "The Art of Facing an Opponent in Wing Chun | Infinite Variations, One Fundamental Principle: Self-Preservation"
+      },
+      "category": {
+        "id": "principles",
+        "zh": "觀念理論",
+        "en": "Concepts & Principles",
+        "status": "draft"
+      },
+      "tags": [],
+      "concepts": [],
+      "skills": [],
+      "difficulty": "to_be_confirmed",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "youtube": {
+        "videoId": "eBTEUeZcjCA",
+        "url": "https://youtu.be/eBTEUeZcjCA",
+        "thumbnail": "https://i.ytimg.com/vi/eBTEUeZcjCA/hqdefault.jpg",
+        "publishedAt": "2026-12-12T15:52:31Z"
+      },
+      "dataStatus": {
+        "youtubeBasic": "confirmed_from_youtube_api",
+        "titleEn": "confirmed",
+        "category": "draft",
+        "updatedAt": "2026-12-12"
       }
     }
   ]
