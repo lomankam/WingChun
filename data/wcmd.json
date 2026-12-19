@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "platformVersion": "V26.0",
   "project": "Master Lo Wing Chun Knowledge Platform",
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-19",
   "sourceNote": "Updated by WingChun Admin one-click publisher.",
   "categories": {
     "forms": {
@@ -1939,6 +1939,39 @@
         "titleEn": "confirmed",
         "category": "draft",
         "updatedAt": "2026-12-12"
+      }
+    },
+    {
+      "episode": 54,
+      "title": {
+        "zh": "詠春的「反應之鑰」｜打開武學思想，讓所學功夫自然發揮",
+        "en": "Wing Chun: The Key to Reaction | Unlock Your Mind and Let Your Kung Fu Flow"
+      },
+      "category": {
+        "id": "principles",
+        "zh": "觀念理論",
+        "en": "Concepts & Principles",
+        "status": "draft"
+      },
+      "tags": [],
+      "concepts": [],
+      "skills": [],
+      "difficulty": "to_be_confirmed",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "youtube": {
+        "videoId": "Qci14FJ9OTY",
+        "url": "https://youtu.be/Qci14FJ9OTY",
+        "thumbnail": "https://i.ytimg.com/vi/Qci14FJ9OTY/hqdefault.jpg",
+        "publishedAt": "2026-12-19T12:39:18Z"
+      },
+      "dataStatus": {
+        "youtubeBasic": "confirmed_from_youtube_api",
+        "titleEn": "confirmed",
+        "category": "draft",
+        "updatedAt": "2026-12-19"
       }
     }
   ]
