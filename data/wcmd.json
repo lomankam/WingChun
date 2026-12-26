@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "platformVersion": "V26.0",
   "project": "Master Lo Wing Chun Knowledge Platform",
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-26",
   "sourceNote": "Updated by WingChun Admin one-click publisher.",
   "categories": {
     "forms": {
@@ -1972,6 +1972,39 @@
         "titleEn": "confirmed",
         "category": "draft",
         "updatedAt": "2026-12-19"
+      }
+    },
+    {
+      "episode": 55,
+      "title": {
+        "zh": "詠春的「反應」與「回擊」之辨｜從真實感知到力量的自然轉化",
+        "en": "Reaction vs. Counterattack in Wing Chun | From Genuine Perception to the Natural Transformation of Force"
+      },
+      "category": {
+        "id": "principles",
+        "zh": "觀念理論",
+        "en": "Concepts & Principles",
+        "status": "draft"
+      },
+      "tags": [],
+      "concepts": [],
+      "skills": [],
+      "difficulty": "to_be_confirmed",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "youtube": {
+        "videoId": "Cg4zSCiAIO0",
+        "url": "https://youtu.be/Cg4zSCiAIO0",
+        "thumbnail": "https://i.ytimg.com/vi/Cg4zSCiAIO0/hqdefault.jpg",
+        "publishedAt": "2026-12-26T10:58:17Z"
+      },
+      "dataStatus": {
+        "youtubeBasic": "confirmed_from_youtube_api",
+        "titleEn": "confirmed",
+        "category": "draft",
+        "updatedAt": "2026-12-26"
       }
     }
   ]
